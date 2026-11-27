@@ -3,7 +3,7 @@
 - **Auteur :** Gregory Kabasele
 - **Date :** 27/11/2026
 - **Exercice :** Situation 1
-- **Usage IA :** Claude Opus 5.5 (effort moyen), utilisé comme aide à la résolution, ainsi que pour la rédaction, la reformulation et la mise en page Markdown. Les manipulations, tests et captures ont été réalisés par moi-même. Voir le compte-rendu en fin de rapport.
+- **Usage IA :** Claude Opus 5.5 (effort moyen), utilisé comme aide à la résolution, ainsi que pour la rédaction, la reformulation et la mise en page Markdown. Les manipulations, tests et captures ont été réalisés par moi-même.
 
 # 1. Bug Report
 
